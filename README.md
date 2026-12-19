@@ -1,4 +1,4 @@
-# Ultima III: Exodus NES Fixes v1.0
+# Ultima III: Exodus NES Fixes v1.1
 
 **By RetchERezzed**
 
@@ -6,7 +6,7 @@ A standalone quality-of-life patch for the original USA NES release. Original ga
 
 ![Native emulator gameplay preview](Ultima_III_Exodus_NES_Fixes_v1.0.gif)
 
-[Download the v1.0 BPS patch ZIP](Ultima_III_Exodus_NES_Fixes_v1.0.zip)
+[Download the v1.1 BPS patch ZIP](Ultima_III_Exodus_NES_Fixes_v1.1.zip)
 
 ## Features
 
@@ -16,13 +16,18 @@ A standalone quality-of-life patch for the original USA NES release. Original ga
 - Faster menu navigation: hold a D-pad direction for repeat.
 - Original timed castle escape compensated for extra rendering preparation.
 
+## v1.1 update
+
+Rebuilt for the clean USA dump with the NES 2.0 header (CRC32 DBD44D33). The patched ROM is byte-for-byte identical to v1.0, verified by two independent BPS application checks. No gameplay changes. This release does not accept the older AF09AF09 header or other header variants.
+
 ## Installation
 
 Apply the BPS patch included in the ZIP to your own clean, headered USA NES ROM. The ZIP includes the full readme.txt.
 
 | Check | CRC32 |
 |---|---|
-| Clean ROM | AF09AF09 |
+| Clean headered ROM | DBD44D33 |
+| Headerless PRG (identification only) | A4062017 |
 | Patched ROM | BD59D986 |
 
 ## Compatibility
