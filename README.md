@@ -35,3 +35,7 @@ Apply the BPS patch included in the ZIP to your own clean, headered USA NES ROM.
 Requires an emulator supporting MMC3 (mapper 4), 512 KB PRG, 8 KB CHR RAM, four-screen nametable memory and battery SRAM. Extended/unlimited sprites are recommended to reduce hardware-limit sprite dropout. Physical NES cartridges are unverified. Walking and progressive window reveals may be slower because of the revised rendering preparation. Do not stack with Vice & Virtue or other patches. Back up native saves and do not reuse old emulator save states.
 
 This is an unofficial fan patch. No ROM, BIOS or emulator is included.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
